@@ -1,1 +1,1 @@
-placeholder
+07:00 UTC cron runs the loop. 1) Birdeye + Jupiter price API: SOL spot, 24h volume; flag move ≥3% or volume 2x 7-day median. 2) Helius webhooks + Dexscreener: new SOL pairs with ≥$50k liquidity, ≥$100k 24h volume, rising holders. 3) SolanaFM failed-tx rate >15% = congestion; DefiLlama TVL swing ≥5%. 4) LunarCrush social volume ≥2x + X trending terms; ignore single-account pumps. 5) Score each signal 0–3; alert via Telegram only at total ≥6, dedup per token+signal 6h. Quiet Sunday: one digest. Violent day: re-run hourly.
